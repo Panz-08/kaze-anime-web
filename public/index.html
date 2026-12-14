@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101014"><meta name="description" content="Jelajahi anime subtitle Indonesia dengan Kaze.">
+  <title>Kaze — Anime Discovery</title><link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <div class="ambient"></div>
+  <header class="topbar">
+    <a class="brand" href="#" data-nav="home"><span class="brand-mark">K</span><span>KAZE<span class="brand-sub">ANIME</span></span></a>
+    <nav class="nav">
+      <button class="nav-item active" data-nav="home">Beranda</button>
+      <button class="nav-item" data-nav="ongoing">Ongoing</button>
+      <button class="nav-item" data-nav="completed">Completed</button>
+      <button class="nav-item" data-nav="schedule">Jadwal</button>
+      <button class="nav-item" data-nav="genres">Genre</button>
+      <button class="nav-item" data-nav="directory">A–Z</button>
+    </nav>
+    <label class="provider-picker" for="providerSelect"><span>Sumber</span><select id="providerSelect" aria-label="Pilih sumber data"></select></label>
+    <form class="search" id="searchForm"><span>⌕</span><input id="searchInput" placeholder="Cari anime..." autocomplete="off"><kbd>ENTER</kbd></form>
+    <button class="mobile-menu" id="mobileMenu" aria-label="Buka menu">☰</button>
+  </header>
+
+  <main id="app">
+    <section class="hero">
+      <div class="hero-copy"><div class="eyebrow"><i></i> ANIME DISCOVERY, REIMAGINED</div>
+        <h1>Temukan cerita<br>yang <em>berarti.</em></h1>
+        <p>Jelajahi anime favoritmu, ikuti episode terbaru, dan temukan tontonan berikutnya.</p>
+        <div class="hero-actions"><button class="btn primary" data-nav="ongoing">Jelajahi anime <span>↗</span></button><button class="btn ghost" data-nav="schedule">Lihat jadwal</button></div>
+      </div>
+      <div class="hero-art"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="hero-symbol">風</div><div class="hero-caption">YOUR NEXT<br>FAVORITE STORY</div></div>
+    </section>
+    <section class="content-section" id="homeOngoing"><div class="section-head"><div><div class="eyebrow">SEDANG TAYANG</div><h2>Ongoing anime</h2></div><button class="text-link" data-nav="ongoing">Lihat semua ↗</button></div><div class="grid" id="ongoingGrid"></div></section>
+    <section class="content-section"><div class="section-head"><div><div class="eyebrow">SELESAI TAYANG</div><h2>Completed anime</h2></div><button class="text-link" data-nav="completed">Lihat semua ↗</button></div><div class="grid" id="completedGrid"></div></section>
+    <footer><span class="brand small"><span class="brand-mark">K</span>KAZE</span><span>Antarmuka komunitas untuk Kaze Anime API.</span><span class="footer-status"><i></i> <b id="statusText">Menghubungkan API</b></span></footer>
+  </main>
+  <script src="https://cdn.jsdelivr.net/npm/hls.js@1/dist/hls.min.js"></script>
+  <script src="/app.js?v=2"></script>
+</body></html>
